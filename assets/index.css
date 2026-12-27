@@ -1,0 +1,32 @@
+header {
+    text-align: center;
+    margin-top: 3em;
+    padding: 3em;
+}
+
+header #logo {
+    max-width: 100%;
+    height: auto;
+}
+
+main {
+    padding: 3em;
+}
+
+h1, h2 {
+    margin: 0.25em;
+}
+
+hr {
+    border: none;
+    margin: 0;
+}
+
+hr:after {
+    content: "~";
+    display: block;
+    text-align: center;
+    color: #ffffff;
+    font-size: 3em;
+    line-height: 0.5;
+}

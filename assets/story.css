@@ -1,0 +1,105 @@
+h1, h2 {
+    margin: 0
+}
+
+main {
+    margin: 1dvh;
+    overflow: clip;
+}
+
+main > article {
+    position: relative;
+    margin-inline: auto;
+    max-width: 70ch;
+    height: 98dvh;
+}
+
+main > article > * {
+    opacity: 0;
+}
+
+.element {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transition: opacity 1500ms ease, transform 1500ms ease;
+}
+
+.element > div {
+    max-height: 100%;
+}
+
+.element.active {
+    opacity: 1;
+    transform: translateY(-50%);
+}
+
+.element.above {
+    opacity: 0;
+    transform: translateY(-150%);
+}
+
+.element.below {
+    opacity: 0;
+    transform: translateY(50%);
+}
+
+.tag-number {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 1;
+    transition: opacity 750ms linear;
+}
+
+.tag-number.hidden {
+    opacity: 0;
+}
+
+.controls {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    white-space: nowrap;
+    fill: #d12d33;
+    cursor: pointer;
+}
+
+.tag-number {
+    font-size: 1em;
+    top: 5dvh;
+}
+
+.element {
+    height: 72dvh;
+}
+
+.controls {
+    font-size: 1em;
+    top: 90dvh;
+}
+
+.controls > a {
+    margin-left: 3pt;
+    margin-right: 3pt;
+}
+
+@media (max-width: 961px) {
+    .tag-number {
+        font-size: 1.5em;
+        top: 2dvh;
+    }
+
+    .controls {
+        font-size: 1.5em;
+    }
+
+    .controls > a {
+        margin-left: 0.5em;
+        margin-right: 0.5em;
+    }
+}
